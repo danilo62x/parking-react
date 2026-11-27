@@ -6,8 +6,6 @@
 
 Um estacionamento com os dois lados, feito em React 19, TypeScript, Vite 6 e Tailwind CSS v4: o site que vende mensalidade e o balcão que toca o pátio. O motorista vê cada unidade com as vagas livres agora, a tabela de tarifas e os planos. O operador dá entrada num veículo — com a vaga compatível mais próxima sugerida — e dá saída com o valor calculado pela tarifa: primeira faixa, faixas adicionais, tolerância que sai de graça, teto da diária e adicional noturno, mostrados linha a linha em vez de um total seco. Tem mapa de vagas por setor e andar, mensalistas com vencimento e caixa que fecha por forma de pagamento. A ocupação é derivada das próprias vagas, então mapa e painel nunca divergem. Três unidades, cento e vinte vagas e um mês de tickets vêm como dados de exemplo, persistidos em `localStorage`, sem backend nenhum.
 
-Prévia ao vivo: https://template.dev.br/preview/parking-react/
-
 ## Telas incluídas
 
 14 telas, cobrindo o site público e a área autenticada:
@@ -92,11 +90,7 @@ O mesmo sistema existe em cinco tecnologias, com as mesmas telas e a mesma ident
 - Laravel 11 + Blade: https://github.com/danilo62x/parking-laravel
 - HTML estático: https://github.com/danilo62x/parking-html
 
-O catálogo completo, de templates grátis e pagos, está em https://template.dev.br
-
-## Apoie este projeto
-
-Este template é gratuito e licenciado sob MIT. Se ele te poupou tempo, você pode apoiar o trabalho com uma doação em https://template.dev.br/doar?template=parking-react
+Mais templates gratuitos (painéis admin, sistemas por segmento e apps Flutter): https://github.com/danilo62x?tab=repositories
 
 ## Licença
 
